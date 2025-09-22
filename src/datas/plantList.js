@@ -2,8 +2,7 @@ export const plantList = [
 	{
 		name: 'monstera',
 		category: 'classique',
-		id: '1ed',
-    isBestSale: true,
+		id: '1ed'
 	},
 	{
 		name: 'ficus lyrata',
